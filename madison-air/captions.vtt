@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.550 --> 00:00:11.545
+Madison Air asked to see voice, chat and email handled in one place, with Copilot helping the rep at every step. This is one customer's day, filmed on the real product.
+
+00:00:12.845 --> 00:00:22.409
+Dana Whitfield runs facilities at Lakeview Medical, a hospital on Madison Air's Healthcare Priority plan. Morgan is the service rep who looks after her.
+
+00:00:23.709 --> 00:00:31.423
+Morgan works in the Copilot Service workspace: her open cases, the work waiting in her queues, and Copilot alongside.
+
+00:00:32.723 --> 00:00:34.313
+First, the phone.
+
+00:00:35.723 --> 00:00:43.462
+Dana calls Madison Air's service line. The call is routed to Morgan, and the notification tells her who's calling before she answers.
+
+00:00:44.762 --> 00:00:51.276
+Her number matches her contact record, so Lakeview Medical's details are open the moment the call connects.
+
+00:00:52.576 --> 00:00:59.925
+Copilot transcribes the call as it happens and tracks sentiment, so Morgan can listen to Dana instead of taking notes.
+
+00:01:01.225 --> 00:01:09.706
+Dana describes a high static pressure alarm on air handler three. Morgan asks Copilot what to check on a FANWALL unit serving an operating room.
+
+00:01:11.006 --> 00:01:17.210
+Copilot answers from Madison Air's own knowledge articles, step by step, with citations Morgan can open.
+
+00:01:18.510 --> 00:01:25.408
+Still on the call, she opens a case: a clear title, high priority, and the readings and next steps in the description.
+
+00:01:26.708 --> 00:01:34.143
+She saves it. The call is linked to the new case automatically, and Copilot has already written the case summary.
+
+00:01:35.443 --> 00:01:41.497
+Dana's sentiment has turned positive, and Convert to Work Order is one click away, ready for the technician's visit.
+
+00:01:42.797 --> 00:01:48.036
+When Dana hangs up, Copilot writes the conversation summary. There are no wrap-up notes to type.
+
+00:01:49.336 --> 00:01:52.221
+Later that morning, Dana follows up on the website.
+
+00:01:53.521 --> 00:01:59.777
+She opens chat on madisonair.com and asks when the technician will arrive for case fourteen eighty-five.
+
+00:02:01.077 --> 00:02:03.870
+The chat is routed to Morgan, and she accepts it.
+
+00:02:05.170 --> 00:02:13.013
+Dana's record opens with the morning's case already linked, and the voice call is right there on the timeline. Nobody asks her to repeat herself.
+
+00:02:14.313 --> 00:02:24.920
+Morgan asks Copilot what a Healthcare Priority customer is entitled to. The answer, four-hour onsite response, comes with citations, and she can send it to Dana in one click.
+
+00:02:26.220 --> 00:02:31.854
+Dana has her answer in seconds: a technician onsite within four hours, at two thirty today.
+
+00:02:33.154 --> 00:02:41.122
+Then she mentions a second problem: the pharmacy cleanroom pressure monitor is reading low. Morgan opens a new case without leaving the chat.
+
+00:02:42.422 --> 00:02:47.727
+Case fourteen eighty-six is saved and linked to the chat, and Copilot summarizes it straight away.
+
+00:02:49.027 --> 00:02:52.183
+Dana has her new case number before the chat ends.
+
+00:02:53.483 --> 00:03:01.073
+She ends the chat, and Copilot summarizes the whole conversation, both cases included, for whoever picks this up next.
+
+00:03:02.373 --> 00:03:05.404
+In the afternoon, Dana sends the email she mentioned on the call.
+
+00:03:06.704 --> 00:03:12.483
+Her quote request for replacement Ruskin dampers is waiting in the Madison Air service desk email queue.
+
+00:03:13.783 --> 00:03:22.079
+Morgan opens it: two fire and smoke dampers failed their life safety test, and Dana needs a quote and lead times before her state inspection.
+
+00:03:23.379 --> 00:03:28.486
+One click converts the email to a case, with Dana already set as the customer.
+
+00:03:29.786 --> 00:03:36.698
+The new case is marked as email, Copilot summarizes Dana's request, and her email sits on the case timeline.
+
+00:03:37.998 --> 00:03:44.485
+She replies from the timeline, and Draft with Copilot opens in the editor. Morgan tells it what the reply should cover.
+
+00:03:45.785 --> 00:03:56.858
+Copilot drafts it from Madison Air's knowledge base: the two Ruskin dampers, two to three weeks standard, a five-day Healthcare Priority expedite, and a technician to install and re-test them.
+
+00:03:58.158 --> 00:04:03.405
+Each fact is cited to its source. Morgan reviews it, keeps it, and sends.
+
+00:04:04.705 --> 00:04:10.801
+The reply goes out, and the whole thread, Dana's request and Morgan's answer, lives on the case.
+
+00:04:12.101 --> 00:04:26.699
+Voice, chat and email in one workspace. Dana known on every channel, with her history following her. And Copilot answering, summarizing and drafting, so Morgan spends her time on the customer. That's Dynamics 365 Contact Center.
