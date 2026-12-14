@@ -1,0 +1,124 @@
+WEBVTT
+
+00:00:00.550 --> 00:00:10.982
+Madison Air asked to see voice, chat and email handled in one place. First, why that matters to the business. Then one customer's day, on the real product.
+
+00:00:12.282 --> 00:00:24.843
+When a hospital's air handler alarms, every minute counts. Microsoft gives Madison Air one platform to respond faster: agents, the apps your people work in, and one picture of the customer underneath.
+
+00:00:26.143 --> 00:00:34.578
+Agents take on the routine work, like status checks, case updates and simple questions, around the clock. Your people spend their time on the calls that really need them.
+
+00:00:35.878 --> 00:00:47.433
+Contact Center, Customer Service and Field Service share one case, from the first call to the technician onsite. Nothing is re-keyed, nothing falls between teams, and response commitments are easier to keep.
+
+00:00:48.733 --> 00:00:57.478
+With Teams and Outlook built in, a rep can pull in an engineer while the customer is still on the line. Problems get solved on the first contact, not after a callback.
+
+00:00:58.778 --> 00:01:09.664
+Dataverse, Microsoft Graph and Fabric connect it all, so every agent, app and person works from the same customer record, and leaders can see where service is winning and where it's slipping.
+
+00:01:10.964 --> 00:01:20.447
+The result: customers who never have to repeat themselves, reps who resolve more, and service that keeps customers coming back. Here's what that looks like on the real product.
+
+00:01:21.747 --> 00:01:30.612
+Dana Whitfield runs facilities at Lakeview Medical, a hospital on Madison Air's Healthcare Priority plan. Morgan is the service rep who looks after her.
+
+00:01:31.912 --> 00:01:39.348
+Morgan works in the Copilot Service workspace: her open cases, the work waiting in her queues, and Copilot alongside.
+
+00:01:40.648 --> 00:01:45.216
+First, the phone. Before a person picks up, an AI agent answers.
+
+00:01:46.516 --> 00:01:56.941
+Madison Air's virtual agent answers every call instantly, day or night. It's built in Copilot Studio without code, and it simply asks callers what they need, in their own words.
+
+00:01:58.241 --> 00:02:09.381
+Dana reports an alarm on the air handler serving her surgical wing. The agent recognizes a healthcare emergency, flags it Healthcare Priority, and transfers her to a person with exactly what she said.
+
+00:02:10.681 --> 00:02:16.970
+The call goes straight to Morgan, marked as escalated from the virtual agent, so she knows it's already been triaged.
+
+00:02:18.270 --> 00:02:28.348
+When she answers, everything the agent heard is in front of her: the transcript, the Healthcare Priority note, and Lakeview Medical's record. Dana never repeats herself.
+
+00:02:29.648 --> 00:02:37.226
+Copilot transcribes the rest of the call as it happens and tracks sentiment, so Morgan can listen to Dana instead of taking notes.
+
+00:02:38.526 --> 00:02:45.776
+Dana says the alarm keeps coming back. Morgan asks Copilot what to check on a FANWALL unit serving an operating room.
+
+00:02:47.076 --> 00:02:53.378
+Copilot answers from Madison Air's own knowledge articles, step by step, with citations Morgan can open.
+
+00:02:54.678 --> 00:03:01.626
+Still on the call, she opens a case: a clear title, high priority, and the readings and next steps in the description.
+
+00:03:02.926 --> 00:03:06.196
+She saves it, and the call is linked to the new case automatically.
+
+00:03:07.496 --> 00:03:14.102
+Dana's sentiment has turned positive, and Convert to Work Order is one click away, ready for the technician's visit.
+
+00:03:15.402 --> 00:03:22.823
+When Dana hangs up, Copilot writes the conversation summary, the virtual agent's part included. There are no wrap-up notes to type.
+
+00:03:24.123 --> 00:03:27.168
+Later that morning, Dana follows up on the website.
+
+00:03:28.468 --> 00:03:35.516
+She opens chat on madisonair.com and asks when the technician will arrive for case fourteen eighty-five.
+
+00:03:36.816 --> 00:03:40.771
+The chat is routed to Morgan, and she accepts it.
+
+00:03:42.071 --> 00:03:49.609
+Dana's record opens with the morning's case already linked, and the voice call is right there on the timeline. Nobody asks her to repeat herself.
+
+00:03:50.909 --> 00:04:01.783
+Morgan asks Copilot what a Healthcare Priority customer is entitled to. The answer, four-hour onsite response, comes with citations, and she can send it to Dana in one click.
+
+00:04:03.083 --> 00:04:09.009
+Dana has her answer in seconds: a technician onsite within four hours, at two thirty today.
+
+00:04:10.309 --> 00:04:17.728
+Then she mentions a second problem: the pharmacy cleanroom pressure monitor is reading low. Morgan opens a new case without leaving the chat.
+
+00:04:19.028 --> 00:04:24.935
+Case fourteen eighty-six is saved and linked to the chat, and Copilot summarizes it straight away.
+
+00:04:26.235 --> 00:04:29.512
+Dana has her new case number before the chat ends.
+
+00:04:30.812 --> 00:04:37.632
+She ends the chat, and Copilot summarizes the whole conversation, both cases included, for whoever picks this up next.
+
+00:04:38.932 --> 00:04:42.417
+In the afternoon, Dana sends the email she mentioned on the call.
+
+00:04:43.717 --> 00:04:50.246
+Her quote request for replacement Ruskin dampers is waiting in the Madison Air service desk email queue.
+
+00:04:51.546 --> 00:04:59.665
+Morgan opens it: two fire and smoke dampers failed their life safety test, and Dana needs a quote and lead times before her state inspection.
+
+00:05:00.965 --> 00:05:05.535
+One click converts the email to a case, with Dana already set as the customer.
+
+00:05:06.835 --> 00:05:13.566
+The new case is marked as email, Copilot summarizes Dana's request, and her email sits on the case timeline.
+
+00:05:14.866 --> 00:05:21.675
+She replies from the timeline, and Draft with Copilot opens in the editor. Morgan tells it what the reply should cover.
+
+00:05:22.975 --> 00:05:34.254
+Copilot drafts it from Madison Air's knowledge base: the two Ruskin dampers, two to three weeks standard, a five-day Healthcare Priority expedite, and a technician to install and re-test them.
+
+00:05:35.554 --> 00:05:40.640
+Each fact is cited to its source. Morgan reviews it, keeps it, and sends.
+
+00:05:41.940 --> 00:05:47.775
+The reply goes out, and the whole thread, Dana's request and Morgan's answer, lives on the case.
+
+00:05:49.075 --> 00:06:07.688
+A virtual agent answers every call and flags what's urgent. Customers like Dana never repeat themselves, on any channel. Reps resolve more, because Copilot answers, summarizes and drafts for them, and Teams brings experts in on the first contact. That's Microsoft's customer service platform, working for Madison Air.
